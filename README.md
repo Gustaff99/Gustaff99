@@ -26,11 +26,11 @@
   <tr>
     <td width="50%" valign="top">
       <p align="center">
-        🌌 <b><a href="https://github.com/Gustaff99/starnet">starnet</a></b>
-        <img src="https://img.shields.io/badge/AI_AGENTS-00f0ff?style=flat-square" alt="tag">
-        <img src="https://img.shields.io/github/stars/Gustaff99/starnet?style=social" alt="Stars">
+        🚗 <b><a href="https://github.com/Gustaff99/AC8227L-HeadUnit-Mod">AC8227L-HeadUnit-Mod</a></b>
+        <img src="https://img.shields.io/badge/FIRMWARE_MOD-ff6b35?style=flat-square" alt="tag">
+        <img src="https://img.shields.io/github/stars/Gustaff99/AC8227L-HeadUnit-Mod?style=social" alt="Stars">
         <br>
-        A living pixel-art station where real AI agents do real work. Local-first desktop agent harness — bring your own key, watch your crew actually run.
+        Modified boot + ARM2 firmware for AutoChips AC8227L car head units: CPU overclock 1391 MHz, boot performance, AHD rear camera auto-connect. · <i>Mod de firmware boot + ARM2 para pantallas AC8227L: overclock CPU, rendimiento de arranque, cámara trasera AHD.</i>
       </p>
     </td>
     <td width="50%" valign="top">
