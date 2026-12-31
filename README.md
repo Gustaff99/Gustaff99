@@ -3,12 +3,8 @@
 <img src="https://github.com/Gustaff99/Gustaff99/assets/62730827/fa548d0f-2579-4303-8f09-1d71b014cf09" alt="Neural Network" width="120">
 
 <h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=28&pause=1000&color=00f0ff&center=true&vCenter=true&width=800&lines=Hi%2C+I%27m+Gus+%F0%9F%91%8B%3BSoftware+Engineer+👻+Deep+learning+%F0%9F%A7%A0%3BComputer+Engineering%2F%2F+UNED+%F0%9F%8E%93" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=28&pause=1000&color=00f0ff&center=true&vCenter=true&width=800&lines=Hey%2C+I%27m+Gus+%F0%9F%91%8B%3BSoftware+Engineer+%F0%9F%91%BB%3B68+6F+6C+61+20+63+61+72+61+63+6F+6C+61%3BComputer+Engineering+%2F%2F+UNED+%F0%9F%8E%93" alt="Typing SVG" />
 </h1>
-
-<p align="center">
-🔍 Here you will find a bunch of personal projects. 🎓
-</p>
 
 </div>
 
