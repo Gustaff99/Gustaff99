@@ -7,10 +7,8 @@
 </h1>
 
 <p align="center">
-🔍 Here you will find a bunch of personal projects. I'm a software engineer at Mensatui Boats and a final-year Computer Engineering student at UNED, interested in deep learning, local AI inference and scientific computing. 🎓
+🔍 Here you will find a bunch of personal projects. 🎓
 </p>
-
-<img src="https://img.shields.io/badge/CURRENTLY-DEEP_LEARNING_&_WEB_DEV-39ff14?style=flat-square" alt="status">
 
 </div>
 
